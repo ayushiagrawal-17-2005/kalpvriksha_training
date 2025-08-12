@@ -8,16 +8,16 @@
 #include<string.h>
 
 //all the properties share different memory location
-struct employee{
+typedef struct employee{
     char name[50];
     int emp_id;
-};
+}employee;
 
 //similiar to struct but all the properties share same memory location
-union car{
+typedef union car{
     char name[30];
     int model_no;
-};
+}car;
 
 //Enums are set of Integral Constants 
 enum days{
